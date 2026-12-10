@@ -1,5 +1,7 @@
 # StockSense - Smart Finance Platform
 
+Built by [Sachin Rathod](https://sachin.page/) — Full Stack Developer & Software Engineer
+
 StockSense is a comprehensive, intelligent financial platform built specifically for modern retail investors. Moving far beyond standard market tracking applications, it integrates real-time data feeds, AI-driven document analysis, algorithmic trust scoring, and conversational AI into a cohesive mentor and portfolio management system.
 
 ## Table of Contents
